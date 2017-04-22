@@ -1,3 +1,5 @@
+## **This page is deprecated, please look to sharelatex.**
+
 Welcome to the ml_embedded wiki!
 
 # Simulation tool 
